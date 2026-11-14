@@ -1,8 +1,8 @@
 aid: amazon-managed-apache-flink
 name: Amazon Managed Service for Apache Flink
-description: Amazon Managed Service for Apache Flink is the easiest way to transform and analyze streaming
-  data in real time with Apache Flink. It enables you to build sophisticated streaming analytics applications
-  using Apache Flink with fully managed infrastructure and pay-as-you-go pricing.
+description: Amazon Managed Service for Apache Flink is the easiest way to transform and analyze streaming data in real time with Apache Flink.
+  It enables you to build sophisticated streaming analytics applications using Apache Flink with fully managed infrastructure and pay-as-you-go
+  pricing.
 type: Index
 deliveryModel:
   model: saas
@@ -23,12 +23,13 @@ accessModel:
   try_now: false
   public: false
   label: Paid
-  confidence: medium
+  confidence: high
   source:
   - plans
   - authentication
+  - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-managed-apache-flink.png
 tags:
@@ -47,44 +48,56 @@ url: https://raw.githubusercontent.com/api-evangelist/amazon-managed-apache-flin
 created: '2026-03-16'
 modified: '2026-09-16'
 specificationVersion: '0.23'
-apis:
-- aid: amazon-managed-apache-flink:amazon-managed-apache-flink-amazon-kinesis-analytics-api
-  name: Amazon Managed Service for Apache Flink Amazon Kinesis Analytics API
-  description: >-
-    The Amazon Kinesis Analytics API from Amazon Managed Service for Apache Flink — 31 operation(s) for
-    amazon kinesis analytics.
-  humanURL: https://aws.amazon.com/managed-service-apache-flink/
-  baseURL: https://kinesisanalytics.amazonaws.com
-  tags:
-  - Amazon Kinesis Analytics
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-managed-apache-flink-amazon-kinesis-analytics-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/managed-flink/latest/apiv2/Welcome.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/managed-service-apache-flink/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/managed-service-apache-flink/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/managed-service-apache-flink/faqs/
-  - type: JSONSchema
-    url: json-schema/amazon-managed-apache-flink-application-detail-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-managed-apache-flink-context.jsonld
-- aid: amazon-managed-apache-flink:amazon-managed-apache-flink-operations-api
-  name: Amazon Managed Service for Apache Flink Managed Apache Flink Operations API
-  description: >-
-    The Managed Apache Flink Operations API from Amazon Managed Service for Apache Flink — 2 operation(s)
-    for managed apache flink operations.
-  humanURL: https://aws.amazon.com/managed-service-apache-flink/
-  baseURL: https://kinesisanalytics.amazonaws.com
-  tags:
-  - Managed Apache Flink Operations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-managed-apache-flink-operations-api-openapi.yml
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
 common:
+- type: Spectral
+  url: rules/amazon-managed-apache-flink-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-managed-apache-flink-rules.yml
+- type: Spectral
+  url: rules/amazon-managed-apache-flink-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-managed-apache-flink-vocabulary.yml
+- type: AgentSkill
+  url: skills/_index.yml
+- type: DataModel
+  url: data-model/amazon-managed-apache-flink-data-model.yml
+- type: CLI
+  url: cli/amazon-managed-apache-flink-cli.yml
+- type: Conventions
+  url: conventions/amazon-managed-apache-flink-conventions.yml
+- type: Compliance
+  url: https://aws.amazon.com/compliance/
+- type: Lifecycle
+  url: lifecycle/amazon-managed-apache-flink-lifecycle.yml
+- type: ErrorCatalog
+  url: errors/amazon-managed-apache-flink-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-managed-apache-flink-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-managed-apache-flink-llms.txt
+- type: SecurityTxt
+  url: well-known/amazon-managed-apache-flink-security.txt
+- type: WellKnown
+  url: well-known/amazon-managed-apache-flink-well-known.yml
+- type: Hosts
+  url: hosts/amazon-managed-apache-flink-hosts.yml
+- type: Vendors
+  url: vendors/amazon-managed-apache-flink-vendors.yml
+- type: SDKs
+  url: packages/amazon-managed-apache-flink-packages.yml
+- type: Packages
+  url: packages/amazon-managed-apache-flink-packages.yml
+- type: Security
+  url: https://aws.amazon.com/security/?nc2=h_dsc_aa_sec
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+- type: APIReference
+  url: https://docs.aws.amazon.com/cli/latest/reference/kinesisanalyticsv2/
+- type: GettingStarted
+  url: https://docs.aws.amazon.com/AmazonRDS/latest/gettingstartedguide/what-is-rds
 - type: Plans
   url: plans/amazon-managed-apache-flink-plans-pricing.yml
 - type: RateLimits
@@ -119,7 +132,7 @@ common:
 - type: Support
   url: https://aws.amazon.com/premiumsupport/
 - type: Blog
-  url: https://aws.amazon.com/blogs/big-data/tag/amazon-managed-service-for-apache-flink/
+  url: https://aws.amazon.com/blogs/big-data/category/analytics/amazon-managed-service-for-apache-flink/
 - type: GitHubOrganization
   url: https://github.com/aws
 - type: Console
@@ -139,8 +152,7 @@ common:
 - type: Features
   data:
   - name: Fully Managed Apache Flink
-    description: Run Apache Flink applications without managing infrastructure, patching, or capacity
-      planning.
+    description: Run Apache Flink applications without managing infrastructure, patching, or capacity planning.
   - name: Auto Scaling
     description: Automatically scales application parallelism based on streaming data volume.
   - name: Application Snapshots
@@ -152,15 +164,13 @@ common:
 - type: UseCases
   data:
   - name: Real-Time Analytics
-    description: Build streaming analytics pipelines to analyze data as it arrives from IoT devices, logs,
-      or transactions.
+    description: Build streaming analytics pipelines to analyze data as it arrives from IoT devices, logs, or transactions.
   - name: Event-Driven Processing
     description: Process and transform event streams for real-time dashboards and operational monitoring.
   - name: Anomaly Detection
     description: Detect anomalies in streaming data for fraud detection and security monitoring.
   - name: ETL Pipelines
-    description: Build real-time ETL pipelines to transform and enrich streaming data before loading to
-      destinations.
+    description: Build real-time ETL pipelines to transform and enrich streaming data before loading to destinations.
 - type: Integrations
   data:
   - name: Amazon Kinesis Data Streams
@@ -171,8 +181,86 @@ common:
     description: Read reference data from S3 and write output to S3 buckets.
   - name: Amazon CloudWatch
     description: Monitor application metrics and logs in CloudWatch.
-maintainers:
-- FN: Kin Lane
-  email: kin@apievangelist.com
+- type: UsageTerms
+  url: terms/amazon-managed-apache-flink-terms-of-service.yml
+- type: Attestations
+  url: compliance/amazon-managed-apache-flink-compliance.yml
+- type: AIPreferences
+  url: ai-preferences/amazon-managed-apache-flink-ai-preferences.yml
+- type: DataLicense
+  url: data-license/amazon-managed-apache-flink-data-license.yml
+apis:
+- aid: amazon-managed-apache-flink:amazon-managed-apache-flink-amazon-kinesis-analytics-api
+  name: Amazon Managed Service for Apache Flink Amazon Kinesis Analytics API
+  description: The Amazon Kinesis Analytics API from Amazon Managed Service for Apache Flink — 31 operation(s) for amazon kinesis analytics.
+  humanURL: https://aws.amazon.com/managed-service-apache-flink/
+  baseURL: https://kinesisanalytics.amazonaws.com
+  tags:
+  - Amazon Kinesis Analytics
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-managed-apache-flink-amazon-kinesis-analytics-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/managed-flink/latest/apiv2/Welcome.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/managed-service-apache-flink/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/managed-service-apache-flink/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/managed-service-apache-flink/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-managed-apache-flink-application-detail-schema.json
+  - type: JSONLD
+    url: json-ld/amazon-managed-apache-flink-context.jsonld
+- aid: amazon-managed-apache-flink:amazon-managed-apache-flink-operations-api
+  name: Amazon Managed Service for Apache Flink Managed Apache Flink Operations API
+  description: The Managed Apache Flink Operations API from Amazon Managed Service for Apache Flink — 2 operation(s) for managed apache flink
+    operations.
+  humanURL: https://aws.amazon.com/managed-service-apache-flink/
+  baseURL: https://kinesisanalytics.amazonaws.com
+  tags:
+  - Managed Apache Flink Operations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-managed-apache-flink-operations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-managed-apache-flink-discover-input-schema-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-apache-flink-discover-input-schema-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-apache-flink-rollback-application-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-apache-flink-list-application-operations-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-apache-flink-rollback-application-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-apache-flink-list-application-operations-response-schema.json
+- aid: amazon-managed-apache-flink:amazon-managed-apache-flink-snapshot-api
+  name: Amazon Managed Service for Apache Flink Managed Apache Flink Snapshot API
+  description: The Managed Apache Flink Snapshot API from Amazon Managed Service for Apache Flink — 6 operation(s) for managed apache flink snapshot.
+  humanURL: https://aws.amazon.com/managed-service-apache-flink/
+  baseURL: https://kinesisanalytics.amazonaws.com
+  tags:
+  - Managed Apache Flink Snapshot
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-managed-apache-flink-snapshot-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-managed-apache-flink-import-snapshot-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-apache-flink-delete-snapshot-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-apache-flink-create-snapshot-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-apache-flink-create-snapshot-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-apache-flink-import-snapshot-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-managed-apache-flink-list-snapshots-request-schema.json
 x-parent: amazon-web-services
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 8
+  pass: local-v6

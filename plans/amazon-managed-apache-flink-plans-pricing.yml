@@ -2,6 +2,7 @@
 generated: '2026-10-28'
 method: searched
 source: https://aws.amazon.com/managed-service-apache-flink/pricing/
+name: Amazon Managed Service for Apache Flink API Plans
 sources:
 - https://aws.amazon.com/managed-service-apache-flink/pricing/
 provenance:
@@ -44,7 +45,7 @@ plans:
   unit: GB-month
   included_quota: Optional point-in-time recovery
 x-canonical:
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   vocabulary: engine/economics/plans-canonical.yml
   models:
   - hybrid

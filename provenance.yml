@@ -5,12 +5,21 @@ artifacts:
   agentic-access/amazon-managed-apache-flink-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-managed-apache-flink-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/amazon-managed-apache-flink-authentication.yml:
     method: derived
     evidence: declared in the artifact
   capabilities/amazon-managed-apache-flink-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  cli/amazon-managed-apache-flink-cli.yml:
+    method: searched
+    evidence: declared in the artifact
   ? collections/amazon-managed-apache-flink-x-amz-target-kinesisanalytics-20180523-addapplicationcloudwatchloggingoption-api.opencollection.json
   : method: unknown
     evidence: no authorship recorded
@@ -197,6 +206,24 @@ artifacts:
   ? collections/amazon-managed-apache-flink-x-amz-target-kinesisanalytics-20180523-updateapplicationmaintenanceconfiguration-api.postman_collection.json
   : method: unknown
     evidence: no authorship recorded
+  compliance/amazon-managed-apache-flink-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-managed-apache-flink-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-managed-apache-flink-conventions.yml:
+    method: derived
+    evidence: declared in the artifact
+  data-license/amazon-managed-apache-flink-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
+  data-model/amazon-managed-apache-flink-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  errors/amazon-managed-apache-flink-problem-types.yml:
+    method: derived
+    evidence: declared in the artifact
   examples/amazon-managed-apache-flink-add-application-cloud-watch-logging-option-request-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -1094,6 +1121,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-managed-apache-flink-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -1316,6 +1346,12 @@ artifacts:
   json-schema/amazon-managed-apache-flink-create-application-snapshot-response-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-managed-apache-flink-create-snapshot-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-managed-apache-flink-create-snapshot-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-managed-apache-flink-csv-mapping-parameters-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1374,6 +1410,9 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-managed-apache-flink-delete-application-vpc-configuration-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-managed-apache-flink-delete-snapshot-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-managed-apache-flink-deploy-as-application-configuration-description-schema.json:
@@ -1446,6 +1485,12 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-managed-apache-flink-id-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-managed-apache-flink-import-snapshot-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-managed-apache-flink-import-snapshot-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-managed-apache-flink-in-app-stream-name-schema.json:
@@ -1577,6 +1622,12 @@ artifacts:
   json-schema/amazon-managed-apache-flink-limit-exceeded-exception-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-managed-apache-flink-list-application-operations-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-managed-apache-flink-list-application-operations-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-managed-apache-flink-list-application-snapshots-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1602,6 +1653,9 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-managed-apache-flink-list-snapshots-input-limit-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-managed-apache-flink-list-snapshots-request-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-managed-apache-flink-list-tags-for-resource-request-schema.json:
@@ -2888,7 +2942,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -2957,16 +3011,36 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  openapi/_original/amazon-managed-apache-flink-openapi-original.yaml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  lifecycle/amazon-managed-apache-flink-lifecycle.yml:
+    method: searched
+    evidence: declared in the artifact
+  llms/amazon-managed-apache-flink-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-managed-apache-flink-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-managed-apache-flink-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/amazon-managed-apache-flink-amazon-kinesis-analytics-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-managed-apache-flink-operations-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  openapi/amazon-managed-apache-flink-snapshot-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  packages/amazon-managed-apache-flink-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/amazon-managed-apache-flink-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-managed-apache-flink-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -3064,9 +3138,12 @@ artifacts:
   : method: unknown
     evidence: no authorship recorded
   rate-limits/amazon-managed-apache-flink-rate-limits.yml:
-    method: generated
+    method: searched
     evidence: declared in the artifact
   rules/amazon-managed-apache-flink-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-managed-apache-flink-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-managed-apache-flink-spectral-rules.yml:
@@ -3081,12 +3158,44 @@ artifacts:
   security/amazon-managed-apache-flink-vulnerability-disclosure.yml:
     method: searched
     evidence: declared in the artifact
+  skills/_index.yml:
+    method: generated
+    evidence: declared in the artifact
+  skills/amazon-managed-apache-flink-deploy-application.md:
+    method: generated
+    evidence: declared in the artifact
+  skills/amazon-managed-apache-flink-update-and-rollback.md:
+    method: generated
+    evidence: declared in the artifact
   sla/amazon-managed-apache-flink-sla.yml:
     method: generated
     evidence: declared in the artifact
+  smithy/kinesis-analytics-2015-08-14.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/kinesis-analytics/service/2015-08-14/kinesis-analytics-2015-08-14.json
+      (sha256 0564b37ae04f, fetched 2026-11-11T21:12:17+00:00)
   smithy/kinesis-analytics-v2-2018-05-23.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/kinesis-analytics-v2/service/2018-05-23/kinesis-analytics-v2-2018-05-23.json
+      (sha256 2eb2e12120c9, fetched 2026-11-11T21:12:16+00:00)
+  terms/amazon-managed-apache-flink-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-managed-apache-flink-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-managed-apache-flink-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-managed-apache-flink-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-managed-apache-flink-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-managed-apache-flink-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-managed-apache-flink-well-known.yml:
     method: unknown
     evidence: no authorship recorded
